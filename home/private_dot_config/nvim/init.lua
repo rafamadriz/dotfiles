@@ -81,7 +81,6 @@ vim.pack.add {
 
 vim.cmd.colorscheme "catppuccin"
 
----@type snacks.Config
 local snacks_config = {
     input     = { enabled = true },
     quickfile = { enabled = true },
@@ -113,8 +112,6 @@ require "configs.mini"
 require "configs.oil"
 require "configs.leap"
 require "configs.format"
-
--- Treesitter
 require "configs.treesitter"
 vim.pack.setup "ts-comments"
 vim.pack.setup "nvim-ts-autotag"
