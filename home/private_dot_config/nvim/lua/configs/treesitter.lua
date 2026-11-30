@@ -25,6 +25,7 @@ local parsers = {
     "html",
     "http",
     "javascript",
+    "jjdescription",
     "json",
     "jsx",
     "lua",
