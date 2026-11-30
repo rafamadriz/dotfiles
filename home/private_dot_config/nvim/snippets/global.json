@@ -62,5 +62,24 @@
         "prefix": [ "!bash", "bashbang" ],
         "body": "#!/usr/bin/env bash",
         "description": "Bash shell script"
+    },
+    "html": {
+        "prefix": [ "html5", "html" ],
+        "body": [
+            "<!DOCTYPE html>",
+            "<html lang=\"en\">",
+            "<head>",
+            "\t<meta charset=\"UTF-8\">",
+            "\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+            "\t<meta name=\"description\" content=\"Basic HTML template\">",
+            "\t<title>HTML Template</title>",
+            "\t<link rel=\"stylesheet\" href=\"style.css\">",
+            "</head>",
+            "<body>",
+            "\t<script type=\"text/javascript\" src=\"script.js\"></script>",
+            "</body>",
+            "</html>"
+        ],
+        "description": "HTML Template"
     }
 }
