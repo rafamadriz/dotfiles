@@ -52,5 +52,15 @@
         "prefix": [ "rt", "re" ],
         "body": "return ",
         "description": "return statement"
+    },
+    "shebang": {
+        "prefix": [ "!sh", "shebang" ],
+        "body": "#!/bin/sh",
+        "description": "POSIX shell script"
+    },
+    "bashscript": {
+        "prefix": [ "!bash", "bashbang" ],
+        "body": "#!/usr/bin/env bash",
+        "description": "Bash shell script"
     }
 }
