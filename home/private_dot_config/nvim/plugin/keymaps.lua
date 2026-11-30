@@ -215,8 +215,3 @@ end, { desc = "Find files in directory" })
 -- git
 map("n", "<leader>gL", Snacks.picker.git_log,      { desc = "Log" })
 map("n", "<leader>gl", Snacks.picker.git_log_file, { desc = "Log file" })
--- lsp
-map("n", "<leader>ld", Snacks.picker.diagnostics_buffer,    { desc = "Document diagnostics" })
-map("n", "<leader>lD", Snacks.picker.diagnostics,           { desc = "Workspace diagnostics" })
-map("n", "<leader>ls", Snacks.picker.lsp_symbols,           { desc = "Document symbols" })
-map("n", "<leader>lS", Snacks.picker.lsp_workspace_symbols, { desc = "Workspace symbols" })

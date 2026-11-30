@@ -31,6 +31,12 @@ local setup_keymaps = function(bufnr)
     map( "n", "<leader>lh", function()
         lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled()) end,
         { desc = "Hints toggle", buf = bufnr })
+
+    if not Snacks then return end
+    map("n", "<leader>ld", Snacks.picker.diagnostics_buffer,    { desc = "Document diagnostics" })
+    map("n", "<leader>lD", Snacks.picker.diagnostics,           { desc = "Workspace diagnostics" })
+    map("n", "<leader>ls", Snacks.picker.lsp_symbols,           { desc = "Document symbols" })
+    map("n", "<leader>lS", Snacks.picker.lsp_workspace_symbols, { desc = "Workspace symbols" })
 end
 
 ---@param client vim.lsp.Client
