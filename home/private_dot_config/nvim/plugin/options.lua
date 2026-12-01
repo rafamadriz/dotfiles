@@ -87,10 +87,10 @@ vim.opt.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpo
 
 -- Use rg as grep program
 if vim.fn.executable "rg" > 0 then
-    vim.opt.grepprg = [[rg --glob "!.git" --vimgrep --no-heading --smart-case --hidden]]
+    vim.opt.grepprg = [[rg --glob '!.git' --vimgrep --no-heading --smart-case --hidden]]
     vim.opt.grepformat = "%f:%l:%c:%m"
 else
-    vim.opt.grepprg = [[grep --line-number --recursive --binary-files=without-match --exclude-dir=.git]]
+    vim.opt.grepprg = [[grep --line-number --recursive --binary-files=without-match --exclude-dir=.git --exclude-dir=.jj]]
     vim.opt.grepformat = "%f:%l:%m"
 end
 
