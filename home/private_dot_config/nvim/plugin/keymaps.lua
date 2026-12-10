@@ -18,9 +18,6 @@ map("n", "g*", [[ms:<c-u>let @/='\V' . escape(expand('<cword>'), '/\')     <bar>
 -- terminal
 map("t", [[<C-\>]], [[<C-\><C-n>]], { desc = "Enter normal mode in terminal" })
 
--- Disable repeat last recorded character
-map("n", "Q", "<Nop>")
-
 -- visual
 map( "n", "gV", [["`[" . strpart(getregtype(), 0, 1) . "`]"]], { expr = true, desc = "Reselect latest changed, put or yanked text" })
 map("x", "/", "<esc>/\\%V",                                    { silent = false, desc = "Search inside visual selection" })
