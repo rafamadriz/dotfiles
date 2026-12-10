@@ -22,6 +22,7 @@ local parsers = {
     "diff",
     "gitcommit",
     "go",
+    "gotmpl",
     "html",
     "http",
     "javascript",
