@@ -32,6 +32,7 @@
                     # PACKAGE MANAGEMENT
                     # ==================
                     # Search for package names at https://search.nixos.org/packages?channel=unstable
+                    # or https://www.nixsearch.com/
                     #
                     # First-time installation:
                     #   nix profile add .\#default
