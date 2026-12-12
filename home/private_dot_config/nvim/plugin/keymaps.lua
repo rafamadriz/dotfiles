@@ -28,10 +28,6 @@ map("x", "/", "<esc>/\\%V",                                    { silent = false,
 -- source: https://github.com/neovim/neovim/issues/16416
 map("i", "<C-c>", "<C-c>")
 
--- Kinda of smooth scrolling. See :help scroll-smooth
--- map("n", "<C-U>", "<C-Y><C-Y><C-Y><C-Y><C-Y><C-Y><C-Y><C-Y><C-Y><C-Y><C-Y>")
--- map("n", "<C-D>", "<C-E><C-E><C-E><C-E><C-E><C-E><C-E><C-E><C-E><C-E><C-E>")
-
 -- Copy/paste with system clipboard
 map({ "n", "x", "v" }, "<leader>y", [["+y]], { desc = "Yank to system clipboard" })
 map("n", "<leader>Y", [["+y$]],              { desc = "Yank to system clipboard (end of line)" })
